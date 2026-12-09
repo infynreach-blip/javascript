@@ -1,0 +1,16 @@
+
+<p id="demo"></p>
+<script>
+    function getTicketPrice(age, isStudent){
+        if(age < 12){
+            return 5;
+        }
+        else if(age < 18){
+            return isStudent ? 6 : 8; 
+        }
+        else{
+            return 12;
+        }
+    }
+    document.getElementById("demo").innerHTML = getTicketPrice(12, true);
+</script>

@@ -1,0 +1,17 @@
+<p id="demo"></p>
+<script>
+    function tallyGrades(scores) {
+        let passed = 0;
+        let failed = 0;
+        for (const score of scores) {
+            if (score >= 60) {
+                passed++;
+            } else {
+                failed++;
+            }
+        }
+        return { passed, failed };
+    }
+    const result = tallyGrades([83, 45, 72, 90, 58]);
+    document.getElementById("demo").innerHTML = `Passed: ${result.passed}, Failed: ${result.failed}`;
+</script>

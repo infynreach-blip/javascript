@@ -1,0 +1,13 @@
+<p id="demo"></p>
+<script>
+    function sumEvenNumbers(limit){
+        let sum = 0;
+        for(let i = 0; i <= limit; i++){
+            if(i % 2 === 0){
+                sum += i
+            }
+        }
+        return sum;
+    }
+    document.getElementById("demo").innerHTML = sumEvenNumbers(10);
+</script>
